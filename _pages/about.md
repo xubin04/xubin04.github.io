@@ -16,7 +16,7 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <div id="about-me">
-<p><em>Last updated: 10 November 2026</em></p>
+<p><em>Last updated: 7 December 2026</em></p>
 
 <p>I am a master's student in the MAIR program at <strong><a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)</a></strong>. I conduct research under the guidance of <strong><a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a></strong> and <strong><a href="https://lancezpf.github.io/">Pengfei Zhou</a></strong>.</p>
 
@@ -30,6 +30,7 @@ redirect_from:
 
 <div class="news-scroll-container" tabindex="0" role="region" aria-label="Latest news">
 <ul class="news-list">
+<li><em>2026.11</em>: &nbsp;🚀 Our paper introducing <a href="https://arxiv.org/abs/2611.38800">AAAWorld</a>, a benchmark that uses human gameplay evaluations to assess AI-generated games, is available on arXiv. <a href="https://arxiv.org/pdf/2611.38800">PDF</a> / <a href="https://bench.cardinal-agi.com/aaaworld">Project</a>.</li>
 <li><em>2026.10</em>: &nbsp;🚀 My first-author paper, <a href="https://arxiv.org/abs/2610.39663">AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers</a>, is now available on arXiv. <a href="https://arxiv.org/pdf/2610.39663">PDF</a> / <a href="https://infrec-cardinal.github.io/AB-Attention/">Project</a> / <a href="https://github.com/InfRec-Cardinal/AB-Attention">Code</a>.</li>
 <li><em>2026.10</em>: &nbsp;🚀 I launched <a href="https://xubin04.github.io/efficient-ai-arxiv-daily/">Efficient AI · arXiv Daily</a>, a daily arXiv feed on efficient LLMs and visual generation.</li>
 <li><em>2026.09</em>: &nbsp;🎉🎉 My first-author paper, <a href="https://neurips.cc/virtual/2026/poster/154661">IMTS-Tokenizer</a>, was accepted to <strong>NeurIPS 2026</strong>.</li>
@@ -92,6 +93,14 @@ redirect_from:
 <h3 class="pub-subhead">Preprints</h3>
 
 <div class="publication-list">
+  <div class="pub-item">
+    <div class="pub-body">
+      <div class="pub-title"><a href="https://arxiv.org/abs/2611.38800">AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?</a></div>
+      <div class="pub-authors">Pengfei Zhou, Yixing Ma, Weidong Tang, …, <strong>Bin Xu</strong>, …, Yang You.</div>
+      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2611.38800, 2026. <a href="https://arxiv.org/abs/2611.38800" aria-label="AAAWorld on arXiv">arXiv</a> / <a href="https://arxiv.org/pdf/2611.38800" aria-label="AAAWorld paper PDF">PDF</a> / <a href="https://bench.cardinal-agi.com/aaaworld" aria-label="AAAWorld project page">Project</a></div>
+    </div>
+  </div>
+
   <div class="pub-item">
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2608.14391">Can We Defend Against AI-Generated Video Attacks on Real-World Crisis Events? A Systematic Evaluation of Detectors, Generators and Social Dissemination (RA-Bench)</a></div>
