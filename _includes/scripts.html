@@ -1,6 +1,6 @@
-<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/main.min.js' | relative_url }}" defer></script>
 <script>
-  $(function () {
+  document.addEventListener('DOMContentLoaded', function () {
     var navigation = $('#site-nav');
     var toggle = navigation.find('button');
     var overflow = navigation.find('.hidden-links');

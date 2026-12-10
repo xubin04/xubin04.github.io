@@ -1,5 +1,5 @@
 <script>
-    $(document).ready(function () {
+    document.addEventListener('DOMContentLoaded', function () {
         var totalCitationElement = document.getElementById('total_cit');
         var citationEles = document.getElementsByClassName('show_paper_citations');
         if (!totalCitationElement && citationEles.length === 0) return;
@@ -8,7 +8,9 @@
         {% else %}
         var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
         {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
+        fetch(gsDataBaseUrl + "google-scholar-stats/gs_data.json")
+          .then(function (response) { return response.json(); })
+          .then(function (data) {
             var totalCitation = data['citedby']
             if (totalCitationElement) totalCitationElement.textContent = totalCitation;
             Array.prototype.forEach.call(citationEles, element => {
@@ -16,6 +18,6 @@
                 var publication = data['publications'][paperId];
                 if (publication) element.textContent = '| Citations: ' + publication['num_citations'];
             });
-        });
+          });
     })
 </script>

@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Xu Bin"
-  avatar           : "/images/xubin.jpg"
+  avatar           : "/images/xubin.webp"
   bio              : "Master's Student, CUHK-Shenzhen"
   location         : "Shenzhen, China"
   employer         :

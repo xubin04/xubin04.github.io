@@ -54,19 +54,19 @@ redirect_from:
       <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2610.39663, 2026. <a href="https://arxiv.org/abs/2610.39663" aria-label="AB-Attention on arXiv">arXiv</a> / <a href="https://arxiv.org/pdf/2610.39663" aria-label="AB-Attention paper PDF">PDF</a> / <a href="https://infrec-cardinal.github.io/AB-Attention/" aria-label="AB-Attention project page">Project</a> / <a href="https://github.com/InfRec-Cardinal/AB-Attention" aria-label="AB-Attention source code">Code</a></div>
     </div>
     <a class="pub-thumb" href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
-      <img src="/images/publications/ab-attention-overview.png" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" loading="lazy" decoding="async">
+      <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
     </a>
   </div>
 
-  <div class="pub-item">
-    <a class="pub-thumb" href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
-      <img src="/images/publications/imts-tokenizer-framework.png" alt="IMTS-Tokenizer architecture: irregular observations, IRAM tokenization, multi-scale processing, cross-channel attention, and query-conditioned prediction." width="1608" height="904" loading="lazy" decoding="async">
-    </a>
+  <div class="pub-item pub-item--wide">
     <div class="pub-body">
       <div class="pub-title"><a href="https://neurips.cc/virtual/2026/poster/154661">IMTS-Tokenizer: Time-Aware Tokenization for Irregular Multivariate Time Series Forecasting</a></div>
       <div class="pub-authors"><strong>Bin Xu</strong>, Yinghua Li, Linqi Han, Xiaoyu Li, Xinghao Yang, Wei Liu, Yongshun Gong.</div>
       <div class="pub-venue"><em>Conference on Neural Information Processing Systems</em> (<strong>NeurIPS</strong>), 2026, Poster. <a href="https://openreview.net/forum?id=ByB7qk2CMI" aria-label="IMTS-Tokenizer on OpenReview">OpenReview</a> / <a href="https://neurips.cc/virtual/2026/poster/154661" aria-label="IMTS-Tokenizer NeurIPS conference page">Conference</a></div>
     </div>
+    <a class="pub-thumb" href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
+      <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: irregular observations are encoded with multi-scale IRAM and anchor-based tokenization, then processed by attention and a query-conditioned prediction head." width="1732" height="680" decoding="async">
+    </a>
   </div>
 </div>
 
@@ -123,7 +123,7 @@ redirect_from:
 
 <div class="education-item">
   <div class="logo-container">
-    <img src="/images/cuhksz-logo.png" alt="CUHK-Shenzhen logo" loading="lazy">
+    <img src="/images/cuhksz-logo.webp" alt="CUHK-Shenzhen logo" width="200" height="200">
   </div>
   <div class="content">
     <div class="title">The Chinese University of Hong Kong, Shenzhen</div>
@@ -134,7 +134,7 @@ redirect_from:
 </div>
 
 <div class="education-item">
-  <div class="logo-container logo-container-sdu"><img src="/images/sdu-logo.svg" alt="Shandong University logo" loading="lazy"></div>
+  <div class="logo-container logo-container-sdu"><img src="/images/sdu-logo.svg" alt="Shandong University logo" width="525" height="163"></div>
   <div class="content">
     <div class="title">Shandong University</div>
     <div class="subtitle">B.S. in Artificial Intelligence, School of Software</div>
@@ -148,7 +148,7 @@ redirect_from:
 {: #internships .section-title .section-title-internship}
 
 <div class="internship-item">
-  <div class="logo-container"><img src="/images/infrec-logo.png" alt="InfRec logo" width="128" height="111" loading="lazy"></div>
+  <div class="logo-container"><img src="/images/infrec-logo.png" alt="InfRec logo" width="128" height="111"></div>
   <div class="content">
     <div class="title"><a href="https://cardinal-agi.com/">InfRec</a></div>
     <div class="subtitle">Research Intern · Startup</div>
@@ -166,7 +166,7 @@ redirect_from:
 </div>
 
 <div class="internship-item">
-  <div class="logo-container"><img src="/images/ucf-logo.png" alt="University of Central Florida logo" loading="lazy"></div>
+  <div class="logo-container"><img src="/images/ucf-logo.png" alt="University of Central Florida logo" width="192" height="192"></div>
   <div class="content">
     <div class="title"><a href="https://excel-lab.github.io/EXcel-Lab-Website/">EXCEL Lab</a></div>
     <div class="subtitle">University of Central Florida</div>
@@ -176,7 +176,7 @@ redirect_from:
 
 <div class="internship-item">
   <div class="logo-container">
-    <img src="/images/hkust-gz-logo.png" alt="HKUST (Guangzhou) logo" loading="lazy">
+    <img src="/images/hkust-gz-logo.webp" alt="HKUST (Guangzhou) logo" width="400" height="112">
   </div>
   <div class="content">
     <div class="title">DI<sup>2</sup> Lab</div>
@@ -186,7 +186,7 @@ redirect_from:
 </div>
 
 <div class="internship-item">
-  <div class="logo-container logo-container-sdu"><img src="/images/sdu-logo.svg" alt="Shandong University logo" loading="lazy"></div>
+  <div class="logo-container logo-container-sdu"><img src="/images/sdu-logo.svg" alt="Shandong University logo" width="525" height="163"></div>
   <div class="content">
     <div class="title"><a href="https://time.sdu.edu.cn/index.htm">Time Lab</a></div>
     <div class="subtitle">Shandong University</div>
