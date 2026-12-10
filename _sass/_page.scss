@@ -494,13 +494,31 @@
 
 .publication-list--selected {
   .pub-item {
-    align-items: center;
-    gap: 1em;
-    margin-bottom: 1.1em;
+    align-items: flex-start;
+    gap: 1.15em;
+    margin-bottom: 1.4em;
+  }
+
+  .pub-thumb {
+    flex-basis: 260px;
   }
 
   .pub-thumb--panoramic {
-    flex-basis: 340px;
+    flex-basis: 400px;
+  }
+
+  .pub-title {
+    font-size: 1.05em;
+    margin-bottom: 0.35em;
+  }
+
+  .pub-authors {
+    font-size: 1em;
+    margin-bottom: 0.3em;
+  }
+
+  .pub-venue {
+    font-size: 0.95em;
   }
 }
 
