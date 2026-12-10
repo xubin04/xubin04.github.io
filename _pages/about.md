@@ -44,13 +44,13 @@ redirect_from:
 # Publications
 {: #publications .section-title .section-title-publication}
 
-<h3 class="pub-subhead">Selected First-Author Publications</h3>
+<h3 class="pub-subhead">Selected First-Author Publications <a href="https://scholar.google.com/citations?user=UDiUIGwAAAAJ&amp;hl=en">(full list)</a></h3>
 
 <div class="publication-list">
   <div class="pub-item">
     <div class="pub-thumb">
       <a href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
-        <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
+        <img src="/images/publications/ab-attention-teaser.webp" alt="AB-Attention teaser: generated video frames and method overview with intra-block clustering, probability-weighted sparse sampling, and tiled execution." width="960" height="540" decoding="async">
       </a>
     </div>
     <div class="pub-body">
@@ -63,7 +63,7 @@ redirect_from:
   <div class="pub-item">
     <div class="pub-thumb">
       <a href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
-        <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: irregular observations are encoded with multi-scale IRAM and anchor-based tokenization, then processed by attention and a query-conditioned prediction head." width="1732" height="680" decoding="async">
+        <img src="/images/publications/imts-tokenizer-teaser.webp" alt="IMTS-Tokenizer teaser: architecture overview with multi-scale IRAM, anchor-based tokenization, multi-head attention, and query-conditioned prediction head." width="960" height="540" decoding="async">
       </a>
     </div>
     <div class="pub-body">

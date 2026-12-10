@@ -517,12 +517,12 @@
 .pub-item {
   display: flex;
   align-items: flex-start;
-  gap: 1.25em;
-  margin-bottom: 1.75em;
+  gap: 1.35em;
+  margin-bottom: 1.85em;
 }
 
 .pub-thumb {
-  flex: 0 0 240px;
+  flex: 0 0 250px;
 
   a {
     display: block;
@@ -539,6 +539,13 @@
     height: auto;
     border: 1px solid $border-color;
     border-radius: 6px;
+    transition: $global-transition;
+  }
+
+  a:hover img {
+    border-color: rgba($info-color, 0.45);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    transform: translateY(-1px);
   }
 }
 
@@ -551,18 +558,20 @@
 @media (max-width: 600px) {
   .pub-item {
     flex-direction: column;
-    gap: 0.6em;
+    gap: 0.65em;
   }
   .pub-thumb {
     flex: 0 0 auto;
     width: 100%;
-    max-width: 320px;
+    max-width: 340px;
   }
 }
 
 .pub-title {
-  font-weight: 600;
-  margin-bottom: 0.25em;
+  font-size: 1.04em;
+  font-weight: 700;
+  line-height: 1.45;
+  margin-bottom: 0.35em;
 
   a {
     color: $info-color;
@@ -577,20 +586,24 @@
 
 .pub-authors {
   color: $gray;
-  margin-bottom: 0.25em;
-  font-size: 0.95em;
+  margin-bottom: 0.3em;
+  font-size: 0.96em;
+  line-height: 1.55;
 
   strong {
     color: $darker-gray;
+    font-weight: 700;
   }
 }
 
 .pub-venue {
   color: $gray;
-  font-size: 0.9em;
+  font-size: 0.92em;
+  line-height: 1.55;
 
   strong {
     color: $danger-color;
+    font-weight: 700;
   }
 
   a {
