@@ -46,40 +46,38 @@ redirect_from:
 
 <h3 class="pub-subhead">Selected First-Author Publications</h3>
 
-<div class="publication-list publication-list--selected">
+<div class="publication-list">
   <div class="pub-item">
+    <a class="pub-thumb" href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
+      <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
+    </a>
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2610.39663">AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers</a></div>
       <div class="pub-authors"><strong>Bin Xu</strong>, Mo Zhang, Zhengfeiyang Zhang, Xinfeng Yang, Yixing Ma, Wei Wang, HeXin Wang, Pengfei Zhou, Wangbo Zhao.</div>
-      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2610.39663, 2026.</div>
-      <div class="pub-links"><a href="https://arxiv.org/abs/2610.39663" aria-label="AB-Attention on arXiv">arXiv</a><a href="https://arxiv.org/pdf/2610.39663" aria-label="AB-Attention paper PDF">PDF</a><a href="https://infrec-cardinal.github.io/AB-Attention/" aria-label="AB-Attention project page">Project</a><a href="https://github.com/InfRec-Cardinal/AB-Attention" aria-label="AB-Attention source code">Code</a></div>
+      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2610.39663, 2026. <a href="https://arxiv.org/abs/2610.39663" aria-label="AB-Attention on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2610.39663" aria-label="AB-Attention paper PDF">PDF</a> &middot; <a href="https://infrec-cardinal.github.io/AB-Attention/" aria-label="AB-Attention project page">Project</a> &middot; <a href="https://github.com/InfRec-Cardinal/AB-Attention" aria-label="AB-Attention source code">Code</a></div>
     </div>
-    <a class="pub-thumb pub-thumb--panoramic" href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
-      <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
-    </a>
   </div>
 
   <div class="pub-item">
-    <div class="pub-body">
-      <div class="pub-title"><a href="https://neurips.cc/virtual/2026/poster/154661">IMTS-Tokenizer: Time-Aware Tokenization for Irregular Multivariate Time Series Forecasting</a></div>
-      <div class="pub-authors"><strong>Bin Xu</strong>, Yinghua Li, Linqi Han, Xiaoyu Li, Xinghao Yang, Wei Liu, Yongshun Gong.</div>
-      <div class="pub-venue"><em>Conference on Neural Information Processing Systems</em> (<strong>NeurIPS</strong>), 2026, Poster.</div>
-      <div class="pub-links"><a href="https://openreview.net/forum?id=ByB7qk2CMI" aria-label="IMTS-Tokenizer on OpenReview">OpenReview</a><a href="https://neurips.cc/virtual/2026/poster/154661" aria-label="IMTS-Tokenizer NeurIPS conference page">Conference</a></div>
-    </div>
     <a class="pub-thumb" href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
       <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: irregular observations are encoded with multi-scale IRAM and anchor-based tokenization, then processed by attention and a query-conditioned prediction head." width="1732" height="680" decoding="async">
     </a>
+    <div class="pub-body">
+      <div class="pub-title"><a href="https://neurips.cc/virtual/2026/poster/154661">IMTS-Tokenizer: Time-Aware Tokenization for Irregular Multivariate Time Series Forecasting</a></div>
+      <div class="pub-authors"><strong>Bin Xu</strong>, Yinghua Li, Linqi Han, Xiaoyu Li, Xinghao Yang, Wei Liu, Yongshun Gong.</div>
+      <div class="pub-venue"><em>Conference on Neural Information Processing Systems</em> (<strong>NeurIPS</strong>), 2026, Poster. <a href="https://openreview.net/forum?id=ByB7qk2CMI" aria-label="IMTS-Tokenizer on OpenReview">OpenReview</a> &middot; <a href="https://neurips.cc/virtual/2026/poster/154661" aria-label="IMTS-Tokenizer NeurIPS conference page">Conference</a></div>
+    </div>
   </div>
 </div>
 
-<h3 class="pub-subhead">Selected Collaborative Publications <a href="https://scholar.google.com/citations?user=UDiUIGwAAAAJ&amp;hl=en">(Google Scholar)</a></h3>
+<h3 class="pub-subhead">Selected Collaborative Publications <a href="https://scholar.google.com/citations?user=UDiUIGwAAAAJ&amp;hl=en">(full list)</a></h3>
 
 <div class="publication-list">
   <div class="pub-item">
     <div class="pub-body">
       <div class="pub-title"><a href="https://www.ijcai.org/proceedings/2025/394">CAN-ST: Clustering Adaptive Normalization for Spatio-temporal OOD Learning</a></div>
       <div class="pub-authors">Min Yang, Yang An, Jinliang Deng, Xiaoyu Li, <strong>Bin Xu</strong>, Ji Zhong, Xiankai Lu, Yongshun Gong.</div>
-      <div class="pub-venue"><em>International Joint Conference on Artificial Intelligence</em> (<strong>IJCAI</strong>), 2025. <span class="pub-links"><a href="https://www.ijcai.org/proceedings/2025/0394.pdf" aria-label="CAN-ST paper PDF">PDF</a></span></div>
+      <div class="pub-venue"><em>International Joint Conference on Artificial Intelligence</em> (<strong>IJCAI</strong>), 2025. <a href="https://www.ijcai.org/proceedings/2025/0394.pdf" aria-label="CAN-ST paper PDF">PDF</a></div>
     </div>
   </div>
 
@@ -87,7 +85,7 @@ redirect_from:
     <div class="pub-body">
       <div class="pub-title"><a href="https://doi.org/10.1109/TKDE.2025.3565504">STDA: Spatio-Temporal Deviation Alignment Learning for Cross-City Fine-Grained Urban Flow Inference</a></div>
       <div class="pub-authors">Min Yang, Xiaoyu Li, <strong>Bin Xu</strong>, Xiushan Nie, Muming Zhao, Chengqi Zhang, Yu Zheng, Yongshun Gong.</div>
-      <div class="pub-venue"><em>IEEE Transactions on Knowledge and Data Engineering</em> (<strong>TKDE</strong>), 2025. <span class="pub-links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10980031" aria-label="STDA paper PDF on IEEE Xplore" title="Institutional or subscription access may be required">PDF (IEEE)</a></span></div>
+      <div class="pub-venue"><em>IEEE Transactions on Knowledge and Data Engineering</em> (<strong>TKDE</strong>), 2025. <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10980031" aria-label="STDA paper PDF on IEEE Xplore" title="Institutional or subscription access may be required">PDF (IEEE)</a></div>
     </div>
   </div>
 </div>
@@ -99,7 +97,7 @@ redirect_from:
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2611.38800">AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?</a></div>
       <div class="pub-authors">Pengfei Zhou, Yixing Ma, Weidong Tang, …, <strong>Bin Xu</strong>, …, Yang You.</div>
-      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2611.38800, 2026. <span class="pub-links"><a href="https://arxiv.org/abs/2611.38800" aria-label="AAAWorld on arXiv">arXiv</a><a href="https://arxiv.org/pdf/2611.38800" aria-label="AAAWorld paper PDF">PDF</a><a href="https://bench.cardinal-agi.com/aaaworld" aria-label="AAAWorld project page">Project</a></span></div>
+      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2611.38800, 2026. <a href="https://arxiv.org/abs/2611.38800" aria-label="AAAWorld on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2611.38800" aria-label="AAAWorld paper PDF">PDF</a> &middot; <a href="https://bench.cardinal-agi.com/aaaworld" aria-label="AAAWorld project page">Project</a></div>
     </div>
   </div>
 
@@ -107,7 +105,7 @@ redirect_from:
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2608.14391">Can We Defend Against AI-Generated Video Attacks on Real-World Crisis Events? A Systematic Evaluation of Detectors, Generators and Social Dissemination (RA-Bench)</a></div>
       <div class="pub-authors">Shuo Liang, Yixing Ma, Pengfei Zhou, …, <strong>Bin Xu</strong>, …, Wangbo Zhao.</div>
-      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2608.14391, 2026. <span class="pub-links"><a href="https://arxiv.org/abs/2608.14391" aria-label="RA-Bench on arXiv">arXiv</a><a href="https://arxiv.org/pdf/2608.14391" aria-label="RA-Bench paper PDF">PDF</a><a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/" aria-label="RA-Bench project page">Project</a><a href="https://github.com/Shuo-Liang-0111/RA-Bench" aria-label="RA-Bench source code">Code</a><a href="https://huggingface.co/datasets/liangshuo0111/RA-Bench" aria-label="RA-Bench dataset">Dataset</a></span></div>
+      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2608.14391, 2026. <a href="https://arxiv.org/abs/2608.14391" aria-label="RA-Bench on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2608.14391" aria-label="RA-Bench paper PDF">PDF</a> &middot; <a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/" aria-label="RA-Bench project page">Project</a> &middot; <a href="https://github.com/Shuo-Liang-0111/RA-Bench" aria-label="RA-Bench source code">Code</a> &middot; <a href="https://huggingface.co/datasets/liangshuo0111/RA-Bench" aria-label="RA-Bench dataset">Dataset</a></div>
     </div>
   </div>
 
@@ -115,7 +113,7 @@ redirect_from:
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2508.04517">Channel-Independent Federated Traffic Prediction</a></div>
       <div class="pub-authors">Mo Zhang, Xiaoyu Li, <strong>Bin Xu</strong>, Meng Chen, Yongshun Gong.</div>
-      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2508.04517, 2025. <span class="pub-links"><a href="https://arxiv.org/pdf/2508.04517" aria-label="Channel-Independent Federated Traffic Prediction paper PDF">PDF</a></span></div>
+      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2508.04517, 2025. <a href="https://arxiv.org/pdf/2508.04517" aria-label="Channel-Independent Federated Traffic Prediction paper PDF">PDF</a></div>
     </div>
   </div>
 </div>
