@@ -51,7 +51,8 @@ redirect_from:
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2610.39663">AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers</a></div>
       <div class="pub-authors"><strong>Bin Xu</strong>, Mo Zhang, Zhengfeiyang Zhang, Xinfeng Yang, Yixing Ma, Wei Wang, HeXin Wang, Pengfei Zhou, Wangbo Zhao.</div>
-      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2610.39663, 2026. <span class="pub-links"><a href="https://arxiv.org/abs/2610.39663" aria-label="AB-Attention on arXiv">arXiv</a><a href="https://arxiv.org/pdf/2610.39663" aria-label="AB-Attention paper PDF">PDF</a><a href="https://infrec-cardinal.github.io/AB-Attention/" aria-label="AB-Attention project page">Project</a><a href="https://github.com/InfRec-Cardinal/AB-Attention" aria-label="AB-Attention source code">Code</a></span></div>
+      <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2610.39663, 2026.</div>
+      <div class="pub-links"><a href="https://arxiv.org/abs/2610.39663" aria-label="AB-Attention on arXiv">arXiv</a><a href="https://arxiv.org/pdf/2610.39663" aria-label="AB-Attention paper PDF">PDF</a><a href="https://infrec-cardinal.github.io/AB-Attention/" aria-label="AB-Attention project page">Project</a><a href="https://github.com/InfRec-Cardinal/AB-Attention" aria-label="AB-Attention source code">Code</a></div>
     </div>
     <a class="pub-thumb pub-thumb--panoramic" href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
       <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
@@ -62,7 +63,8 @@ redirect_from:
     <div class="pub-body">
       <div class="pub-title"><a href="https://neurips.cc/virtual/2026/poster/154661">IMTS-Tokenizer: Time-Aware Tokenization for Irregular Multivariate Time Series Forecasting</a></div>
       <div class="pub-authors"><strong>Bin Xu</strong>, Yinghua Li, Linqi Han, Xiaoyu Li, Xinghao Yang, Wei Liu, Yongshun Gong.</div>
-      <div class="pub-venue"><em>Conference on Neural Information Processing Systems</em> (<strong>NeurIPS</strong>), 2026, Poster. <span class="pub-links"><a href="https://openreview.net/forum?id=ByB7qk2CMI" aria-label="IMTS-Tokenizer on OpenReview">OpenReview</a><a href="https://neurips.cc/virtual/2026/poster/154661" aria-label="IMTS-Tokenizer NeurIPS conference page">Conference</a></span></div>
+      <div class="pub-venue"><em>Conference on Neural Information Processing Systems</em> (<strong>NeurIPS</strong>), 2026, Poster.</div>
+      <div class="pub-links"><a href="https://openreview.net/forum?id=ByB7qk2CMI" aria-label="IMTS-Tokenizer on OpenReview">OpenReview</a><a href="https://neurips.cc/virtual/2026/poster/154661" aria-label="IMTS-Tokenizer NeurIPS conference page">Conference</a></div>
     </div>
     <a class="pub-thumb" href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
       <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: irregular observations are encoded with multi-scale IRAM and anchor-based tokenization, then processed by attention and a query-conditioned prediction head." width="1732" height="680" decoding="async">
@@ -121,16 +123,15 @@ redirect_from:
 # Education
 {: #education .section-title .section-title-education}
 
+<div class="cv-row cv-row--edu">
 <div class="education-item">
   <div class="logo-container">
     <img src="/images/cuhksz-logo.webp" alt="CUHK-Shenzhen logo" width="200" height="200">
   </div>
   <div class="content">
-    <div class="item-header">
-      <div class="title">The Chinese University of Hong Kong, Shenzhen</div>
-      <div class="date">2026.09 – Present</div>
-    </div>
+    <div class="title">The Chinese University of Hong Kong, Shenzhen</div>
     <div class="subtitle">MAIR program</div>
+    <div class="date">2026.09 – Present</div>
     <div class="description">Under the guidance of <a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a> and <a href="https://lancezpf.github.io/">Pengfei Zhou</a></div>
   </div>
 </div>
@@ -138,12 +139,11 @@ redirect_from:
 <div class="education-item">
   <div class="logo-container logo-container-sdu"><img src="/images/sdu-logo.svg" alt="Shandong University logo" width="525" height="163"></div>
   <div class="content">
-    <div class="item-header">
-      <div class="title">Shandong University</div>
-      <div class="date">2022.09 – 2026.06</div>
-    </div>
+    <div class="title">Shandong University</div>
     <div class="subtitle">B.S. in Artificial Intelligence, School of Software</div>
+    <div class="date">2022.09 – 2026.06</div>
   </div>
+</div>
 </div>
 
 <div id="research-experience"></div>
@@ -151,24 +151,21 @@ redirect_from:
 # Internships
 {: #internships .section-title .section-title-internship}
 
+<div class="cv-row cv-row--intern">
 <div class="internship-item">
   <div class="logo-container"><img src="/images/infrec-logo.png" alt="InfRec logo" width="128" height="111"></div>
   <div class="content">
-    <div class="item-header">
-      <div class="title"><a href="https://cardinal-agi.com/">InfRec</a></div>
-      <div class="date">2026.07 – Present</div>
-    </div>
+    <div class="title"><a href="https://cardinal-agi.com/">InfRec</a></div>
     <div class="subtitle">Research Intern · Startup</div>
+    <div class="date">2026.07 – Present</div>
   </div>
 </div>
 
 <div class="internship-item">
   <div class="logo-container" aria-hidden="true"><span class="logo-placeholder">AI</span></div>
   <div class="content">
-    <div class="item-header">
-      <div class="title">Efficient AI</div>
-      <div class="date">2026.03 – Present</div>
-    </div>
+    <div class="title">Efficient AI</div>
+    <div class="date">2026.03 – Present</div>
     <div class="description">Research under the guidance of <a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a></div>
   </div>
 </div>
@@ -176,11 +173,9 @@ redirect_from:
 <div class="internship-item">
   <div class="logo-container"><img src="/images/ucf-logo.png" alt="University of Central Florida logo" width="192" height="192"></div>
   <div class="content">
-    <div class="item-header">
-      <div class="title"><a href="https://excel-lab.github.io/EXcel-Lab-Website/">EXCEL Lab</a></div>
-      <div class="date">2025.10 – 2025.12</div>
-    </div>
+    <div class="title"><a href="https://excel-lab.github.io/EXcel-Lab-Website/">EXCEL Lab</a></div>
     <div class="subtitle">University of Central Florida</div>
+    <div class="date">2025.10 – 2025.12</div>
   </div>
 </div>
 
@@ -189,22 +184,19 @@ redirect_from:
     <img src="/images/hkust-gz-logo.webp" alt="HKUST (Guangzhou) logo" width="400" height="112">
   </div>
   <div class="content">
-    <div class="item-header">
-      <div class="title">DI<sup>2</sup> Lab</div>
-      <div class="date">2025.06 – 2025.09</div>
-    </div>
+    <div class="title">DI<sup>2</sup> Lab</div>
     <div class="subtitle">The Hong Kong University of Science and Technology (Guangzhou)</div>
+    <div class="date">2025.06 – 2025.09</div>
   </div>
 </div>
 
 <div class="internship-item">
   <div class="logo-container logo-container-sdu"><img src="/images/sdu-logo.svg" alt="Shandong University logo" width="525" height="163"></div>
   <div class="content">
-    <div class="item-header">
-      <div class="title"><a href="https://time.sdu.edu.cn/index.htm">Time Lab</a></div>
-      <div class="date">2023.05 – 2025.05</div>
-    </div>
+    <div class="title"><a href="https://time.sdu.edu.cn/index.htm">Time Lab</a></div>
     <div class="subtitle">Shandong University</div>
+    <div class="date">2023.05 – 2025.05</div>
     <div class="description">Research under the guidance of <a href="https://faculty.sdu.edu.cn/gongyongshun/zh_CN/index.htm">Yongshun Gong</a></div>
   </div>
+</div>
 </div>

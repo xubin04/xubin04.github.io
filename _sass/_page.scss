@@ -54,9 +54,10 @@
 
   #about-me{
     padding: 1.45em 1.7em;
-    background: #fafbfd;
+    background: linear-gradient(135deg, #f6f9fc 0%, #ffffff 100%);
     border-radius: 12px;
     border: 1px solid $border-color;
+    border-left: 3px solid $info-color;
     margin-bottom: 2.1em;
     margin-top: 0;
     font-family: $global-font-family;
@@ -83,22 +84,15 @@
   h1 {
     margin-top: 2em;
     margin-bottom: 0.9em;
-    padding-bottom: 0.5em;
-    border-bottom: 1px solid $border-color;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid rgba($info-color, 0.25);
     font-weight: 700;
-    letter-spacing: -0.015em;
-    color: $darker-gray;
+    letter-spacing: -0.01em;
+    color: $info-color;
     position: relative;
 
     &::after {
-      content: '';
-      position: absolute;
-      bottom: -1px;
-      left: 0;
-      width: 44px;
-      height: 2px;
-      background: $info-color;
-      border-radius: 2px;
+      content: none;
     }
   }
 
@@ -506,8 +500,8 @@
 .publication-list--selected {
   .pub-item {
     flex-direction: column;
-    align-items: stretch;
-    gap: 0.75em;
+    align-items: flex-start;
+    gap: 0.7em;
     margin-bottom: 1.65em;
     padding-bottom: 1.65em;
     border-bottom: 1px solid #f1f5f9;
@@ -524,14 +518,13 @@
   }
 
   .pub-thumb {
-    display: flex;
+    display: inline-block;
     flex: 0 0 auto;
-    width: 100%;
+    width: fit-content;
+    max-width: 100%;
     height: auto;
     min-width: 0;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 14px;
+    padding: 6px;
     background: #ffffff;
     border: 1px solid $border-color;
     border-radius: 8px;
@@ -553,7 +546,7 @@
     img {
       display: block;
       max-width: 100%;
-      max-height: 235px;
+      max-height: 260px;
       width: auto;
       height: auto;
       object-fit: contain;
@@ -565,13 +558,13 @@
   .pub-title {
     font-size: 1.06em;
     line-height: 1.38;
-    margin-bottom: 0.3em;
+    margin-bottom: 0.28em;
   }
 
   .pub-authors {
     font-size: 0.96em;
     line-height: 1.55;
-    margin-bottom: 0.28em;
+    margin-bottom: 0.24em;
   }
 
   .pub-venue {
@@ -583,7 +576,7 @@
 .pub-subhead {
   font-size: 1.12em;
   font-weight: 700;
-  color: $darker-gray;
+  color: $info-color;
   letter-spacing: -0.01em;
   margin: 1.8em 0 0.85em;
 
@@ -712,20 +705,21 @@
 .pub-links {
   display: inline-flex;
   flex-wrap: wrap;
-  gap: 0.35em;
-  margin-left: 0.45em;
+  gap: 0.38em;
+  margin-left: 0.4em;
   vertical-align: baseline;
 
   a {
     display: inline-block;
-    padding: 0.06em 0.5em;
-    font-size: 0.88em;
+    padding: 0.08em 0.62em;
+    font-size: 0.82em;
+    font-weight: 600;
     font-style: normal;
-    line-height: 1.45;
+    line-height: 1.5;
     color: $info-color;
-    background: #f4f7fa;
-    border: 1px solid #dce6f0;
-    border-radius: 4px;
+    background: #f6f9fc;
+    border: 1px solid rgba($info-color, 0.45);
+    border-radius: 999px;
     text-decoration: none;
     transition: $global-transition;
 
@@ -734,6 +728,79 @@
       border-color: $info-color;
       color: #ffffff;
     }
+  }
+}
+
+div.pub-links {
+  display: flex;
+  margin-left: 0;
+  margin-top: 0.38em;
+}
+
+/*
+   Education / Internship multi-column card rows (yyyujintang style)
+   ========================================================================== */
+
+.cv-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85em;
+  margin-bottom: 1.4em;
+
+  &--edu {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 820px) {
+    grid-template-columns: 1fr;
+  }
+
+  .education-item,
+  .internship-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55em;
+    margin-bottom: 0;
+    padding: 0.95em 1.05em;
+    border-left: 3px solid $info-color;
+    background: linear-gradient(to right, #ffffff 0%, #f8fafd 100%);
+  }
+
+  .logo-container {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .title {
+    font-size: 0.96em;
+    line-height: 1.32;
+    margin-bottom: 0.18em;
+  }
+
+  .subtitle {
+    font-size: 0.84em;
+    line-height: 1.42;
+    margin: 0 0 0.2em;
+  }
+
+  .date {
+    font-size: 0.81em;
+    color: $info-color;
+    margin-bottom: 0.15em;
+  }
+
+  .description {
+    font-size: 0.83em;
+    line-height: 1.45;
+    margin-top: 0.25em;
   }
 }
 
