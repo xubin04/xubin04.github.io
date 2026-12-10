@@ -50,7 +50,7 @@ redirect_from:
   <div class="pub-item">
     <div class="pub-thumb">
       <a href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
-        <img src="/images/publications/ab-attention-teaser.webp" alt="AB-Attention teaser: generated video frames and method overview with intra-block clustering, probability-weighted sparse sampling, and tiled execution." width="960" height="540" decoding="async">
+        <img src="/images/publications/ab-attention-teaser.webp?v=2" alt="AB-Attention overview: intra-block clustering selector, probability-weighted sparse sampling, and fine-grained tiled execution." width="960" height="540" decoding="async">
       </a>
     </div>
     <div class="pub-body">
