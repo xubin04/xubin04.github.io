@@ -69,22 +69,22 @@
    Author profile and links
    ========================================================================== */
 .profile_box{
-  padding: 1.5em;
+  padding: 1.35em 1.25em;
 
   @include breakpoint($large) {
-    padding: 1.5em 0.8em;
+    padding: 1.45em 1em;
   }
   @include breakpoint($x-large) {
-    padding: 1.5em;
+    padding: 1.5em 1.25em;
   }
 
   // phones: let the icon row wrap onto its own line under the name
   @media (max-width: #{$small - 1px}) {
     flex-wrap: wrap;
   }
-  background: linear-gradient(to bottom, #ffffff, #fafbfc);
+  background: #ffffff;
   border: 1px solid $border-color;
-  border-radius: $border-radius * 2;
+  border-radius: 12px;
   box-shadow: $box-shadow;
   transition: $global-transition;
 
@@ -95,46 +95,40 @@
   justify-content: flex-start;
   align-content: flex-start;
   align-items: center;
-
-  @include breakpoint($large) {
-    &:hover {
-      box-shadow: $box-shadow-hover;
-      transform: translateY(-2px);
-    }
-  }
 }
 
 .author__avatar {
   display: table-cell;
   vertical-align: top;
   width: 75px;
-  // set width only, for non-square avatars
-  // height: 36px;
 
   @include breakpoint($large) {
     display: block;
     width: auto;
     height: auto;
+    text-align: center;
   }
 
   img {
-    max-width: 175px;
-    min-width: 75px;
+    max-width: 158px;
+    min-width: 72px;
     border-radius: 50%;
     aspect-ratio: 1;
     object-fit: cover;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.1);
     transition: $global-transition;
 
     @include breakpoint($large) {
-      padding: 5px;
-      border: 3px solid $border-color;
-      background: white;
+      display: block;
+      margin: 0 auto 0.35em;
+      padding: 3px;
+      border: 1.5px solid $border-color;
+      background: #ffffff;
 
       &:hover {
-        transform: scale(1.05);
-        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
-        border-color: $info-color;
+        transform: scale(1.02);
+        box-shadow: 0 5px 16px rgba(15, 23, 42, 0.14);
+        border-color: rgba($info-color, 0.45);
       }
     }
   }
@@ -169,7 +163,10 @@
 // Keep the short author name readable across sidebar widths.
 .sidebar .author__name {
   font-family: $global-font-family;
-  font-size: 24px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: $darker-gray;
   white-space: nowrap;
 }
 
@@ -182,21 +179,25 @@
 
 .author__bio {
   margin: 0;
+  color: $gray;
+  font-size: 0.92em;
+  line-height: 1.5;
 
   @include breakpoint($large) {
-    margin-top: 8px;
-    margin-bottom: 12px;
+    margin-top: 4px;
+    margin-bottom: 10px;
   }
 }
 
 .author__motto {
-  margin: 1.25em 0 1.1em;
-  padding: 0.65em 0.8em;
-  border-left: 3px solid $info-color;
-  background: rgba($info-color, 0.06);
-  color: $darker-gray;
-  font-size: $type-size-6;
-  line-height: 1.55;
+  margin: 0.9em 0 1em;
+  padding: 0.55em 0.78em;
+  border-left: 2.5px solid rgba($info-color, 0.65);
+  border-radius: 0 6px 6px 0;
+  background: #f6f9fc;
+  color: $dark-gray;
+  font-size: 0.88em;
+  line-height: 1.5;
 
   p {
     margin: 0;
@@ -308,24 +309,24 @@
   li {
     display: flex;
     align-items: center;
-    margin-bottom: 8px;
+    margin-bottom: 3px;
 
     a, span {
       display: flex;
       align-items: center;
-      padding: 0.5em 0.75em;
-      padding-right: 5px;
+      padding: 0.36em 0.6em;
+      padding-right: 6px;
       color: $text-color;
-      font-size: $type-size-5;
+      font-size: 0.93em;
       text-decoration: none;
-      border-radius: $border-radius;
+      border-radius: 6px;
       transition: $global-transition;
       width: 100%;
 
       i, svg {
-        margin-right: 0.5em;
-        width: 1.2em;
-        height: 1.2em;
+        margin-right: 0.55em;
+        width: 1.15em;
+        height: 1.15em;
         text-align: center;
         color: $gray;
         transition: $global-transition;
@@ -339,9 +340,9 @@
 
     a {
       &:hover {
-        background-color: lighten($info-color, 45%);
+        background-color: rgba($info-color, 0.07);
         color: $info-color;
-        transform: translateX(3px);
+        transform: translateX(2px);
         text-decoration: none;
       }
 
@@ -353,6 +354,7 @@
 
     span {
       cursor: default;
+      color: $gray;
     }
   }
 
@@ -360,25 +362,25 @@
   a {
     display: flex;
     align-items: center;
-    margin-bottom: 8px;
-    padding: 0.5em 0.75em;
-    padding-right: 5px;
+    margin-bottom: 3px;
+    padding: 0.36em 0.6em;
+    padding-right: 6px;
     color: $text-color;
-    font-size: $type-size-5;
+    font-size: 0.93em;
     text-decoration: none;
-    border-radius: $border-radius;
+    border-radius: 6px;
     transition: $global-transition;
 
     &:hover {
-      background-color: lighten($info-color, 45%);
+      background-color: rgba($info-color, 0.07);
       color: $info-color;
-      transform: translateX(3px);
+      transform: translateX(2px);
       text-decoration: none;
     }
 
     i {
-      margin-right: 0.5em;
-      width: 1.2em;
+      margin-right: 0.55em;
+      width: 1.15em;
       text-align: center;
       color: $gray;
       transition: $global-transition;

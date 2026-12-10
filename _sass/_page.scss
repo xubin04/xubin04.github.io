@@ -5,9 +5,10 @@
 #main {
   @include container;
   @include clearfix;
-  margin-top: 1em;
+  margin-top: 1.25em;
   padding-left: 1em;
   padding-right: 1em;
+  padding-bottom: 3.5em;
   animation: intro 0.3s both;
   animation-delay: 0.35s;
 
@@ -52,18 +53,26 @@
   font-family: $global-font-family;
 
   #about-me{
-    padding: 1.5em;
-    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-    border-radius: $border-radius * 2;
+    padding: 1.45em 1.7em;
+    background: #fafbfd;
+    border-radius: 12px;
     border: 1px solid $border-color;
-    margin-bottom: 2em;
-    margin-top: 1em;
+    margin-bottom: 2.1em;
+    margin-top: 0;
     font-family: $global-font-family;
     scroll-margin-top: 6em;
 
+    .about-updated {
+      font-size: 0.84em;
+      font-style: italic;
+      color: $gray;
+      margin-bottom: 0.85em;
+      letter-spacing: 0.01em;
+    }
+
     p {
-      line-height: 1.8;
-      margin-bottom: 1em;
+      line-height: 1.78;
+      margin-bottom: 0.9em;
       font-family: $global-font-family;
     }
 
@@ -72,21 +81,23 @@
     }
   }
   h1 {
-    margin-top: 1.5em;
-    margin-bottom: 0.8em;
-    padding-bottom: 0.6em;
-    border-bottom: 2px solid $border-color;
-    font-weight: 600;
+    margin-top: 2em;
+    margin-bottom: 0.9em;
+    padding-bottom: 0.5em;
+    border-bottom: 1px solid $border-color;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: $darker-gray;
     position: relative;
 
     &::after {
       content: '';
       position: absolute;
-      bottom: -2px;
+      bottom: -1px;
       left: 0;
-      width: 60px;
+      width: 44px;
       height: 2px;
-      background: linear-gradient(to right, $info-color, lighten($info-color, 20%));
+      background: $info-color;
       border-radius: 2px;
     }
   }
@@ -485,52 +496,104 @@
 }
 
 /*
-   Publication List (luqi.info style)
+   Publication List
    ========================================================================== */
 
 .publication-list {
-  margin-top: 1em;
+  margin-top: 0.85em;
 }
 
 .publication-list--selected {
   .pub-item {
     align-items: flex-start;
-    gap: 1.15em;
-    margin-bottom: 1.4em;
+    gap: 1.35em;
+    margin-bottom: 1.45em;
+    padding-bottom: 1.45em;
+    border-bottom: 1px solid #f1f5f9;
+
+    &:last-child {
+      margin-bottom: 0.4em;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
   }
 
   .pub-thumb {
     display: flex;
-    flex: 0 0 300px;
-    min-height: 120px;
+    flex: 0 0 288px;
+    height: 126px;
     min-width: 0;
     align-items: center;
+    justify-content: center;
+    padding: 6px;
+    background: #ffffff;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+    transition: $global-transition;
+
+    &:hover {
+      border-color: rgba($info-color, 0.45);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      transform: translateY(-1px);
+
+      img {
+        box-shadow: none;
+        transform: none;
+      }
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border: none;
+      border-radius: 4px;
+    }
   }
 
   .pub-title {
-    font-size: 1.05em;
+    font-size: 1.06em;
+    line-height: 1.38;
     margin-bottom: 0.35em;
   }
 
   .pub-authors {
-    font-size: 1em;
+    font-size: 0.96em;
+    line-height: 1.55;
     margin-bottom: 0.3em;
   }
 
   .pub-venue {
-    font-size: 0.95em;
+    font-size: 0.93em;
+    line-height: 1.55;
   }
 }
 
 .pub-subhead {
-  font-size: 1.15em;
+  font-size: 1.12em;
   font-weight: 700;
-  color: #2a4365;
-  margin: 2em 0 1em;
+  color: $darker-gray;
+  letter-spacing: -0.01em;
+  margin: 1.8em 0 0.85em;
+
+  &:first-of-type {
+    margin-top: 1.1em;
+  }
 
   a {
-    font-size: 0.8em;
+    font-size: 0.82em;
     font-weight: 400;
+    color: $gray;
+    margin-left: 0.25em;
+
+    &:hover {
+      color: $link-color;
+    }
   }
 }
 
@@ -538,7 +601,15 @@
   display: flex;
   align-items: flex-start;
   gap: 1.25em;
-  margin-bottom: 1.75em;
+  margin-bottom: 1.05em;
+  padding-bottom: 1.05em;
+  border-bottom: 1px solid #f1f5f9;
+
+  &:last-child {
+    margin-bottom: 0.25em;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
 }
 
 .pub-thumb {
@@ -548,7 +619,7 @@
     display: block;
     width: 100%;
     height: auto;
-    border: 1px solid #e0e4e8;
+    border: 1px solid $border-color;
     border-radius: 6px;
   }
 }
@@ -559,22 +630,18 @@
 }
 
 /* stack the thumbnail above the text on phones */
-@media (max-width: 600px) {
+@media (max-width: 680px) {
   .pub-item {
     flex-direction: column;
-    gap: 0.6em;
+    gap: 0.75em;
   }
-  .pub-thumb {
+  .pub-thumb,
+  .publication-list--selected .pub-thumb {
     flex: 0 0 auto;
     width: 100%;
-    max-width: 320px;
+    max-width: 340px;
+    height: auto;
     min-height: 0;
-  }
-
-  .publication-list--selected .pub-thumb--panoramic {
-    flex-basis: auto;
-    width: 100%;
-    max-width: 420px;
   }
 }
 
@@ -596,35 +663,68 @@
 
 .pub-title {
   font-weight: 600;
+  line-height: 1.4;
   margin-bottom: 0.25em;
 
   a {
-    color: #1a73e8;
+    color: $link-color;
     text-decoration: none;
 
     &:hover {
-      color: #1557b0;
-      text-decoration: underline;
+      color: $link-color-hover;
+      border-bottom-color: rgba($link-color-hover, 0.5);
     }
   }
 }
 
 .pub-authors {
-  color: #4a5568;
+  color: #475569;
   margin-bottom: 0.25em;
-  font-size: 0.95em;
+  font-size: 0.94em;
+  line-height: 1.55;
 
   strong {
-    color: #2a4365;
+    color: $darker-gray;
+    font-weight: 700;
   }
 }
 
 .pub-venue {
-  color: #718096;
-  font-size: 0.9em;
+  color: $gray;
+  font-size: 0.91em;
+  line-height: 1.55;
 
   strong {
-    color: #c53030;
+    color: $danger-color;
+    font-weight: 700;
+  }
+}
+
+.pub-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  margin-left: 0.45em;
+  vertical-align: baseline;
+
+  a {
+    display: inline-block;
+    padding: 0.06em 0.5em;
+    font-size: 0.88em;
+    font-style: normal;
+    line-height: 1.45;
+    color: $info-color;
+    background: #f4f7fa;
+    border: 1px solid #dce6f0;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: $global-transition;
+
+    &:hover {
+      background: $info-color;
+      border-color: $info-color;
+      color: #ffffff;
+    }
   }
 }
 
@@ -633,54 +733,81 @@
    ========================================================================== */
 
 .news-scroll-container {
-  max-height: 200px;
+  max-height: 245px;
   overflow-y: auto;
-  padding-right: 8px;
-  margin-top: 0.5em;
+  padding-right: 10px;
+  margin-top: 0.65em;
 
   /* Custom scrollbar styling */
   &::-webkit-scrollbar {
-    width: 6px;
+    width: 5px;
   }
 
   &::-webkit-scrollbar-track {
-    background: #f1f1f1;
-    border-radius: 3px;
+    background: transparent;
   }
 
   &::-webkit-scrollbar-thumb {
-    background: #c1c1c1;
+    background: #d5dde6;
     border-radius: 3px;
 
     &:hover {
-      background: #a1a1a1;
+      background: #b0becd;
     }
   }
 
   /* Firefox scrollbar */
   scrollbar-width: thin;
-  scrollbar-color: #c1c1c1 #f1f1f1;
+  scrollbar-color: #d5dde6 transparent;
 }
 
 .news-list {
-  list-style: disc;
-  padding-left: 1.5em;
+  list-style: none;
+  padding-left: 0;
   margin: 0;
 
   li {
-    margin-bottom: 0.6em;
-    line-height: 1.5;
+    display: flex;
+    align-items: baseline;
+    gap: 0.85em;
+    margin-bottom: 0.55em;
+    padding-bottom: 0.55em;
+    border-bottom: 1px solid #f1f5f9;
+    line-height: 1.55;
+    font-size: 0.96em;
 
-    em {
-      font-style: italic;
+    &:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .news-date {
+      flex: 0 0 4.5em;
+      font-size: 0.88em;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: $info-color;
+      letter-spacing: 0.01em;
+    }
+
+    .news-text {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .news-links {
+      margin-left: 0.25em;
+      font-size: 0.94em;
     }
 
     a {
-      color: #1a73e8;
+      color: $link-color;
       text-decoration: none;
 
       &:hover {
-        text-decoration: underline;
+        color: $link-color-hover;
+        border-bottom-color: rgba($link-color-hover, 0.5);
       }
     }
 
