@@ -48,25 +48,25 @@ redirect_from:
 
 <div class="publication-list publication-list--selected">
   <div class="pub-item">
-    <a class="pub-thumb pub-thumb--panoramic" href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
-      <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
-    </a>
     <div class="pub-body">
       <div class="pub-title"><a href="https://arxiv.org/abs/2610.39663">AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers</a></div>
       <div class="pub-authors"><strong>Bin Xu</strong>, Mo Zhang, Zhengfeiyang Zhang, Xinfeng Yang, Yixing Ma, Wei Wang, HeXin Wang, Pengfei Zhou, Wangbo Zhao.</div>
       <div class="pub-venue"><em>arXiv preprint</em>, arXiv:2610.39663, 2026. <span class="pub-links"><a href="https://arxiv.org/abs/2610.39663" aria-label="AB-Attention on arXiv">arXiv</a><a href="https://arxiv.org/pdf/2610.39663" aria-label="AB-Attention paper PDF">PDF</a><a href="https://infrec-cardinal.github.io/AB-Attention/" aria-label="AB-Attention project page">Project</a><a href="https://github.com/InfRec-Cardinal/AB-Attention" aria-label="AB-Attention source code">Code</a></span></div>
     </div>
+    <a class="pub-thumb pub-thumb--panoramic" href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
+      <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: query clustering for block scoring, probability-weighted sparse sampling, and fine-grained KV blocks packed into Tensor Core tiles." width="2400" height="565" decoding="async">
+    </a>
   </div>
 
   <div class="pub-item">
-    <a class="pub-thumb" href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
-      <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: irregular observations are encoded with multi-scale IRAM and anchor-based tokenization, then processed by attention and a query-conditioned prediction head." width="1732" height="680" decoding="async">
-    </a>
     <div class="pub-body">
       <div class="pub-title"><a href="https://neurips.cc/virtual/2026/poster/154661">IMTS-Tokenizer: Time-Aware Tokenization for Irregular Multivariate Time Series Forecasting</a></div>
       <div class="pub-authors"><strong>Bin Xu</strong>, Yinghua Li, Linqi Han, Xiaoyu Li, Xinghao Yang, Wei Liu, Yongshun Gong.</div>
       <div class="pub-venue"><em>Conference on Neural Information Processing Systems</em> (<strong>NeurIPS</strong>), 2026, Poster. <span class="pub-links"><a href="https://openreview.net/forum?id=ByB7qk2CMI" aria-label="IMTS-Tokenizer on OpenReview">OpenReview</a><a href="https://neurips.cc/virtual/2026/poster/154661" aria-label="IMTS-Tokenizer NeurIPS conference page">Conference</a></span></div>
     </div>
+    <a class="pub-thumb" href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
+      <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: irregular observations are encoded with multi-scale IRAM and anchor-based tokenization, then processed by attention and a query-conditioned prediction head." width="1732" height="680" decoding="async">
+    </a>
   </div>
 </div>
 
