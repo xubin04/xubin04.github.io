@@ -492,6 +492,18 @@
   margin-top: 1em;
 }
 
+.publication-list--selected {
+  .pub-item {
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 1.1em;
+  }
+
+  .pub-thumb--panoramic {
+    flex-basis: 340px;
+  }
+}
+
 .pub-subhead {
   font-size: 1.15em;
   font-weight: 700;
@@ -538,6 +550,12 @@
     flex: 0 0 auto;
     width: 100%;
     max-width: 320px;
+  }
+
+  .publication-list--selected .pub-thumb--panoramic {
+    flex-basis: auto;
+    width: 100%;
+    max-width: 420px;
   }
 }
 
