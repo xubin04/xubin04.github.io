@@ -13,35 +13,35 @@
 }
 
 :root {
-  --ink: #192322;
-  --link: #006f68;
-  --muted: #586567;
-  --line: #dce4e2;
+  --ink: #161b22;
+  --link: #135fa8;
+  --muted: #535e69;
+  --line: #e2e6ea;
   scroll-padding-top: 80px;
 }
 
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  color: #303a3b;
+  color: #23282e;
   background: white;
-  font: 17px/1.5 "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  font: 16px/1.55 "Source Sans 3", "Segoe UI", system-ui, sans-serif;
 }
 main, .masthead nav, footer {
-  max-width: 1016px;
+  max-width: 1032px;
   margin: auto;
   padding: 0 32px;
 }
 h1, h2, h3, h4, figure, p, ul { margin: 0; }
-h1, h2 { font-size: 28px; line-height: 1.15; font-weight: 610; }
-h1 { font-size: 44px; font-weight: 630; }
-strong { font-weight: 585; }
+h1, h2 { font-size: 26px; line-height: 1.2; font-weight: 580; }
+h1 { font-size: 40px; font-weight: 560; }
+strong { font-weight: 600; }
 h1, h2, h4, strong, .title { color: var(--ink); }
 a {
   color: var(--link);
   text-decoration: none;
   text-underline-offset: 3px;
-  font-weight: 570;
+  font-weight: 500;
 }
 a:hover, summary:hover { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
@@ -66,10 +66,10 @@ img { display: block; max-width: 100%; height: auto; }
 
 #about-me {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 218px;
-  gap: 14px 60px;
+  grid-template-columns: minmax(0, 1fr) 204px;
+  gap: 12px 36px;
   align-content: center;
-  padding: 38px 0 32px;
+  padding: 32px 0 28px;
 }
 .identity { gap: 16px; }
 .identity p { color: var(--muted); font-size: 14px; }
@@ -80,26 +80,25 @@ figure {
 }
 figure img {
   width: 100%;
-  height: 244px;
+  height: 226px;
   object-fit: cover;
   object-position: center 35%;
   border-radius: 7px;
 }
 figcaption {
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.4;
   text-wrap: balance;
   text-align: center;
   color: var(--muted);
   margin-top: 10px;
 }
-.bio p, .news-text { text-wrap: pretty; }
-.bio a { white-space: nowrap; }
-.bio a strong { color: inherit; font-weight: 620; }
-.bio p + p { margin-top: 10px; }
+.bio a { white-space: nowrap; font-weight: 550; }
+.bio p + p { margin-top: 10px; text-wrap: pretty; }
+.bio a strong { color: inherit; font-weight: 600; }
 .contacts { gap: 8px 20px; font-size: 15px; margin-top: 3px; }
-.contacts a { color: var(--ink); white-space: nowrap; }
-.contacts i { color: var(--link); margin-right: 6px; }
+.contacts a { white-space: nowrap; }
+.contacts i { font-size: 14px; margin-right: 6px; }
 
 #news, .section-heading, #education, #internships, footer {
   border-top: 1px solid var(--line);
@@ -144,7 +143,7 @@ details .news-list { margin-top: 7px; }
 .pub-thumb a { display: block; cursor: zoom-in; }
 .pub-thumb img { width: 100%; }
 .pub-title { font-size: 18px; line-height: 1.35; text-wrap: balance; }
-.pub-title a { color: inherit; font-weight: 620; }
+.pub-title a { color: inherit; font-weight: 600; }
 .pub-authors { color: var(--muted); margin: 5px 0; font-size: 16px; line-height: 1.4; }
 .pub-venue { gap: 3px 14px; font-size: 15px; }
 .resources { word-spacing: 3px; font-weight: 400; }
