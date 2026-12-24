@@ -4,7 +4,7 @@ stylesheet: /assets/css/home.css
 permalink: /
 title: ""
 excerpt: "Master's student in the MAIR program at CUHK-Shenzhen, researching efficient AI."
-updated: 2026-12-14
+updated: 2026-12-24
 redirect_from:
   - /about/
   - /about.html
@@ -38,6 +38,7 @@ redirect_from:
 <section id="news" aria-labelledby="news-heading">
   <h2 id="news-heading">News</h2>
   <ul class="news-list">
+    <li><span class="news-date">2026.12</span><span class="news-text">🎉 Two papers, <a href="https://arxiv.org/abs/2608.08802">Improving Generalization Robustness of Multimodal RLVR</a> and <a href="https://arxiv.org/abs/2608.14391">RA-Bench</a>, were accepted to <strong>ICLR 2027</strong>.</span></li>
     <li><span class="news-date">2026.12</span><span class="news-text">🚀 Our paper introducing <a href="https://arxiv.org/abs/2612.01719">DyWAM</a>, a dynamic computation framework for World Action Models in efficient robotic manipulation, is available on arXiv. <span class="news-links"><a href="https://arxiv.org/pdf/2612.01719">PDF</a></span></span></li>
     <li><span class="news-date">2026.11</span><span class="news-text">🚀 Our paper introducing <a href="https://arxiv.org/abs/2611.38800">AAAWorld</a>, a benchmark that uses human gameplay evaluations to assess AI-generated games, is available on arXiv. <span class="news-links"><a href="https://arxiv.org/pdf/2611.38800">PDF</a> · <a href="https://bench.cardinal-agi.com/aaaworld">Project</a></span></span></li>
     <li><span class="news-date">2026.10</span><span class="news-text">🚀 My first-author paper, <a href="https://arxiv.org/abs/2610.39663">AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers</a>, is now available on arXiv. <span class="news-links"><a href="https://arxiv.org/pdf/2610.39663">PDF</a> · <a href="https://infrec-cardinal.github.io/AB-Attention/">Project</a> · <a href="https://github.com/InfRec-Cardinal/AB-Attention">Code</a></span></span></li>
@@ -95,6 +96,22 @@ redirect_from:
 <div class="publication-list">
   <div class="pub-item">
     <div class="pub-body">
+      <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.08802">Improving Generalization Robustness of Multimodal RLVR</a></h4>
+      <div class="pub-authors">Pengfei Zhou, Zhiwei Tang, Chenrui Zhou, Lama Moukheiber, Yixing Ma, <strong>Bin Xu</strong>, Jiajun Song, Zhenglin Wan, Wangbo Zhao, Jiasheng Tang, Bohan Zhuang, Fan Wang, Yang You.</div>
+      <div class="pub-venue"><span><em>International Conference on Learning Representations</em> (<strong>ICLR</strong>), 2027.</span> <span class="resources"> <a href="https://arxiv.org/abs/2608.08802" aria-label="Improving Generalization Robustness of Multimodal RLVR on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2608.08802" aria-label="Improving Generalization Robustness of Multimodal RLVR paper PDF">PDF</a></span></div>
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-body">
+      <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.14391">Can We Defend Against AI-Generated Video Attacks on Real-World Crisis Events? A Systematic Evaluation of Detectors, Generators and Social Dissemination (RA-Bench)</a></h4>
+      <div class="pub-authors">Shuo Liang, Yixing Ma, Pengfei Zhou, …, <strong>Bin Xu</strong>, …, Wangbo Zhao.</div>
+      <div class="pub-venue"><span><em>International Conference on Learning Representations</em> (<strong>ICLR</strong>), 2027.</span> <span class="resources"> <a href="https://arxiv.org/abs/2608.14391" aria-label="RA-Bench on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2608.14391" aria-label="RA-Bench paper PDF">PDF</a> &middot; <a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/" aria-label="RA-Bench project page">Project</a> &middot; <a href="https://github.com/Shuo-Liang-0111/RA-Bench" aria-label="RA-Bench source code">Code</a> &middot; <a href="https://huggingface.co/datasets/liangshuo0111/RA-Bench" aria-label="RA-Bench dataset">Dataset</a></span></div>
+    </div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-body">
       <h4 class="pub-title"><a href="https://www.ijcai.org/proceedings/2025/394">CAN-ST: Clustering Adaptive Normalization for Spatio-temporal OOD Learning</a></h4>
       <div class="pub-authors">Min Yang, Yang An, Jinliang Deng, Xiaoyu Li, <strong>Bin Xu</strong>, Ji Zhong, Xiankai Lu, Yongshun Gong.</div>
       <div class="pub-venue"><span><em>International Joint Conference on Artificial Intelligence</em> (<strong>IJCAI</strong>), 2025.</span> <span class="resources"> <a href="https://www.ijcai.org/proceedings/2025/0394.pdf" aria-label="CAN-ST paper PDF">PDF</a></span></div>
@@ -126,22 +143,6 @@ redirect_from:
       <h4 class="pub-title"><a href="https://arxiv.org/abs/2611.38800">AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?</a></h4>
       <div class="pub-authors">Pengfei Zhou, Yixing Ma, Weidong Tang, …, <strong>Bin Xu</strong>, …, Yang You.</div>
       <div class="pub-venue"><span><em>arXiv preprint</em>, arXiv:2611.38800, 2026.</span> <span class="resources"> <a href="https://arxiv.org/abs/2611.38800" aria-label="AAAWorld on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2611.38800" aria-label="AAAWorld paper PDF">PDF</a> &middot; <a href="https://bench.cardinal-agi.com/aaaworld" aria-label="AAAWorld project page">Project</a></span></div>
-    </div>
-  </div>
-
-  <div class="pub-item">
-    <div class="pub-body">
-      <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.14391">Can We Defend Against AI-Generated Video Attacks on Real-World Crisis Events? A Systematic Evaluation of Detectors, Generators and Social Dissemination (RA-Bench)</a></h4>
-      <div class="pub-authors">Shuo Liang, Yixing Ma, Pengfei Zhou, …, <strong>Bin Xu</strong>, …, Wangbo Zhao.</div>
-      <div class="pub-venue"><span><em>arXiv preprint</em>, arXiv:2608.14391, 2026.</span> <span class="resources"> <a href="https://arxiv.org/abs/2608.14391" aria-label="RA-Bench on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2608.14391" aria-label="RA-Bench paper PDF">PDF</a> &middot; <a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/" aria-label="RA-Bench project page">Project</a> &middot; <a href="https://github.com/Shuo-Liang-0111/RA-Bench" aria-label="RA-Bench source code">Code</a> &middot; <a href="https://huggingface.co/datasets/liangshuo0111/RA-Bench" aria-label="RA-Bench dataset">Dataset</a></span></div>
-    </div>
-  </div>
-
-  <div class="pub-item">
-    <div class="pub-body">
-      <h4 class="pub-title"><a href="https://arxiv.org/abs/2608.08802">Improving Generalization Robustness of Multimodal RLVR</a></h4>
-      <div class="pub-authors">Pengfei Zhou, Zhiwei Tang, Chenrui Zhou, Lama Moukheiber, Yixing Ma, <strong>Bin Xu</strong>, Jiajun Song, Zhenglin Wan, Wangbo Zhao, Jiasheng Tang, Bohan Zhuang, Fan Wang, Yang You.</div>
-      <div class="pub-venue"><span><em>arXiv preprint</em>, arXiv:2608.08802, 2026.</span> <span class="resources"> <a href="https://arxiv.org/abs/2608.08802" aria-label="Improving Generalization Robustness of Multimodal RLVR on arXiv">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2608.08802" aria-label="Improving Generalization Robustness of Multimodal RLVR paper PDF">PDF</a></span></div>
     </div>
   </div>
 
