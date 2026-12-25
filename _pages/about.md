@@ -21,7 +21,7 @@ redirect_from:
     <figcaption>High attention, low ego, real impact.</figcaption>
   </figure>
   <div class="bio">
-    <p>I’m a master’s student in the MAIR program at <a href="https://www.cuhk.edu.cn/en" title="The Chinese University of Hong Kong, Shenzhen"><strong>CUHK-Shenzhen</strong></a>, advised by <a href="https://wangbo-zhao.github.io/"><strong>Wangbo Zhao</strong></a> and <a href="https://lancezpf.github.io/"><strong>Pengfei Zhou</strong></a>.</p>
+    <p>I’m a master’s student in the MAIR program at <a href="https://www.cuhk.edu.cn/en" title="The Chinese University of Hong Kong, Shenzhen"><strong>CUHK-Shenzhen</strong></a>, advised by <a href="https://wangbo-zhao.github.io/"><strong>Wangbo Zhao</strong></a> and <a href="https://openreview.net/profile?id=~Pengfei_Zhou1"><strong>Pengfei Zhou</strong></a>.</p>
     <p>My research focuses on <strong>efficient AI</strong>. I work on efficient attention mechanisms, speculative decoding, and low-bit training. My long-term goal is to <strong>advance the frontier of intelligence per unit of compute</strong>.</p>
     <p>I earned my B.S. in Artificial Intelligence from <a href="https://www.sdu.edu.cn/">Shandong University</a> in June 2026.</p>
   </div>
@@ -166,7 +166,7 @@ redirect_from:
     <div class="title">The Chinese University of Hong Kong, Shenzhen</div>
     <div class="subtitle">MAIR program</div>
     <div class="date">2026.09 – Present</div>
-    <div class="description">Under the guidance of <a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a> and <a href="https://lancezpf.github.io/">Pengfei Zhou</a></div>
+    <div class="description">Under the guidance of <a href="https://wangbo-zhao.github.io/">Wangbo Zhao</a> and <a href="https://openreview.net/profile?id=~Pengfei_Zhou1">Pengfei Zhou</a></div>
   </div>
 </div>
 
