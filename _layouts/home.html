@@ -24,6 +24,20 @@
       </form>
       <img alt="">
     </dialog>
+    <dialog id="email-dialog" aria-labelledby="email-dialog-title">
+      <div class="email-dialog-inner">
+        <div class="email-dialog-head">
+          <span id="email-dialog-title">Email</span>
+          <button type="button" class="email-close" aria-label="Close email dialog" title="Close"><i class="fas fa-times" aria-hidden="true"></i></button>
+        </div>
+        <div class="email-address" id="email-address"></div>
+        <div class="email-actions">
+          <button type="button" class="email-btn email-btn-primary" id="email-copy">Copy address</button>
+          <a class="email-btn" id="email-open" href="#">Open mail app</a>
+        </div>
+        <div class="email-feedback" id="email-feedback" role="status" aria-live="polite"></div>
+      </div>
+    </dialog>
     <script>
       const preview = document.getElementById('preview');
       const image = preview.querySelector('img');
@@ -38,6 +52,40 @@
       });
       preview.addEventListener('click', event => {
         if (event.target === preview) preview.close();
+      });
+
+      const emailDialog = document.getElementById('email-dialog');
+      const emailAddress = document.getElementById('email-address');
+      const emailCopy = document.getElementById('email-copy');
+      const emailOpen = document.getElementById('email-open');
+      const emailFeedback = document.getElementById('email-feedback');
+      let currentEmail = '';
+      async function copyEmail() {
+        if (!currentEmail) return;
+        try {
+          await navigator.clipboard.writeText(currentEmail);
+          emailFeedback.textContent = 'Copied to clipboard.';
+          emailCopy.textContent = 'Copied';
+        } catch {
+          emailFeedback.textContent = 'Select the address above to copy.';
+        }
+      }
+      document.querySelectorAll('.email-link').forEach(link => {
+        link.addEventListener('click', event => {
+          if (!emailDialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          currentEmail = link.dataset.email || link.getAttribute('href').replace(/^mailto:/, '');
+          emailAddress.textContent = currentEmail;
+          emailOpen.href = 'mailto:' + currentEmail;
+          emailCopy.textContent = 'Copy address';
+          emailFeedback.textContent = '';
+          emailDialog.showModal();
+        });
+      });
+      emailCopy.addEventListener('click', copyEmail);
+      emailDialog.querySelector('.email-close').addEventListener('click', () => emailDialog.close());
+      emailDialog.addEventListener('click', event => {
+        if (event.target === emailDialog) emailDialog.close();
       });
     </script>
     {% include analytics.html %}

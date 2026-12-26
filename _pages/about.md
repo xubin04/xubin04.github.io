@@ -26,7 +26,7 @@ redirect_from:
     <p>I earned my B.S. in Artificial Intelligence from <a href="https://www.sdu.edu.cn/">Shandong University</a> in June 2026.</p>
   </div>
   <nav class="contacts" aria-label="Contact and profiles">
-    <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
+    <a class="email-link" href="mailto:{{ author.email }}" data-email="{{ author.email }}" title="{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
     <a href="{{ author.googlescholar | escape }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>
     <a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
     <a href="{{ author.openreview }}"><i class="fas fa-book-open" aria-hidden="true"></i>OpenReview</a>
