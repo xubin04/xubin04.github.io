@@ -191,6 +191,7 @@ redirect_from:
     <div class="title"><a href="https://cardinal-agi.com/">InfRec</a></div>
     <div class="subtitle">Research Intern · Startup</div>
     <div class="date">2026.07 – Present</div>
+    <div class="description">Mentored by <a href="https://lancezpf.vercel.app/">Pengfei Zhou</a></div>
   </div>
 </div>
 
