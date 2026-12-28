@@ -22,7 +22,7 @@ redirect_from:
   </figure>
   <div class="bio">
     <p>I’m a master’s student in the MAIR program at <a href="https://www.cuhk.edu.cn/en" title="The Chinese University of Hong Kong, Shenzhen"><strong>CUHK-Shenzhen</strong></a>, advised by <a href="https://wangbo-zhao.github.io/"><strong>Wangbo Zhao</strong></a> and <a href="https://lancezpf.vercel.app/"><strong>Pengfei Zhou</strong></a>.</p>
-    <p>My research focuses on <strong>efficient AI</strong>. I work on efficient attention mechanisms, speculative decoding, and low-bit training. My long-term goal is to <strong>advance the frontier of intelligence per unit of compute</strong>.</p>
+    <p>My research focuses on <strong>efficient model architectures and training algorithms</strong>. I am interested in rethinking how foundation models are structured and optimized so that they learn more effectively, scale more smoothly, and deliver stronger capabilities under finite compute budgets.</p>
     <p>I earned my B.S. in Artificial Intelligence from <a href="https://www.sdu.edu.cn/">Shandong University</a> in June 2026.</p>
     <p class="seeking-note">I am actively seeking research internship opportunities in <strong>LLMs and efficient AI</strong> (e.g., efficient attention, efficient pre-training, and efficient post-training). Feel free to reach out via <a class="email-link" href="mailto:{{ author.email }}" data-email="{{ author.email }}" title="{{ author.email }}">email</a>!</p>
   </div>
