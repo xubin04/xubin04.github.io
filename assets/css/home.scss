@@ -96,6 +96,15 @@ figcaption {
 .bio a { white-space: nowrap; font-weight: 550; }
 .bio p + p { margin-top: 10px; text-wrap: pretty; }
 .bio a strong { color: inherit; font-weight: 600; }
+.seeking-note {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #f4f8fc;
+  border-left: 3px solid var(--link);
+  border-radius: 0 6px 6px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
 .contacts { gap: 8px 20px; font-size: 15px; margin-top: 3px; }
 .contacts a { white-space: nowrap; }
 .contacts i { font-size: 14px; margin-right: 6px; }
