@@ -11,6 +11,12 @@
   font-weight: 200 900;
   font-display: swap;
 }
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
 
 :root {
   --ink: #161b22;
@@ -25,7 +31,7 @@ body {
   margin: 0;
   color: #23282e;
   background: white;
-  font: 16px/1.55 "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  font: 15.5px/1.6 "Source Sans 3", "Segoe UI", system-ui, sans-serif;
 }
 main, .masthead nav, footer {
   max-width: 1032px;
@@ -33,8 +39,8 @@ main, .masthead nav, footer {
   padding: 0 32px;
 }
 h1, h2, h3, h4, figure, p, ul { margin: 0; }
-h1, h2 { font-size: 26px; line-height: 1.2; font-weight: 580; }
-h1 { font-size: 40px; font-weight: 560; }
+h1, h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 25px; line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; }
+h1 { font-size: 42px; line-height: 1.15; letter-spacing: -0.02em; }
 strong { font-weight: 600; }
 h1, h2, h4, strong, .title { color: var(--ink); }
 a {
@@ -93,6 +99,7 @@ figcaption {
   color: var(--muted);
   margin-top: 10px;
 }
+.bio p { font-size: 16px; line-height: 1.62; }
 .bio a { white-space: nowrap; font-weight: 550; }
 .bio p + p { margin-top: 10px; text-wrap: pretty; }
 .bio a strong { color: inherit; font-weight: 600; }
@@ -102,8 +109,8 @@ figcaption {
   background: #f4f8fc;
   border-left: 3px solid var(--link);
   border-radius: 0 6px 6px 0;
-  font-size: 15px;
-  line-height: 1.5;
+  font-size: 16px;
+  line-height: 1.62;
 }
 .contacts { gap: 8px 20px; font-size: 15px; margin-top: 3px; }
 .contacts a { white-space: nowrap; }
@@ -117,7 +124,8 @@ figcaption {
 .news-list {
   list-style: none;
   padding: 0;
-  font-size: 16px;
+  font-size: 15px;
+  line-height: 1.56;
   display: grid;
   gap: 7px;
   margin-top: 16px;
@@ -125,8 +133,8 @@ figcaption {
 .news-list li { display: grid; grid-template-columns: 82px 1fr; }
 .news-company-logo { display: inline-block; width: 18px; vertical-align: middle; margin-right: 4px; }
 .news-links { white-space: nowrap; }
-.news-date, .date, footer { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
-.news-date { line-height: 24px; }
+.news-date, .date, footer { color: var(--muted); font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.news-date { line-height: 23.5px; }
 summary {
   position: absolute;
   top: 33px;
@@ -141,7 +149,7 @@ details .news-list { margin-top: 7px; }
 .section-heading, footer { justify-content: space-between; gap: 5px 12px; }
 .pub-subhead {
   color: var(--muted);
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 600;
   margin: 22px 0 15px;
 }
@@ -151,10 +159,10 @@ details .news-list { margin-top: 7px; }
 .pub-thumb { flex: 0 0 27%; }
 .pub-thumb a { display: block; cursor: zoom-in; }
 .pub-thumb img { width: 100%; }
-.pub-title { font-size: 18px; line-height: 1.35; text-wrap: balance; }
+.pub-title { font-family: "Source Serif 4", Georgia, serif; font-size: 17.5px; line-height: 1.38; text-wrap: balance; }
 .pub-title a { color: inherit; font-weight: 600; }
-.pub-authors { color: var(--muted); margin: 5px 0; font-size: 16px; line-height: 1.4; }
-.pub-venue { gap: 3px 14px; font-size: 15px; }
+.pub-authors { color: var(--muted); margin: 5px 0; font-size: 14.5px; line-height: 1.48; }
+.pub-venue { gap: 3px 14px; font-size: 14.5px; line-height: 1.45; }
 .resources { word-spacing: 3px; font-weight: 400; }
 .resources a { word-spacing: normal; white-space: nowrap; }
 
