@@ -4,7 +4,7 @@ stylesheet: /assets/css/home.css
 permalink: /
 title: ""
 excerpt: "Master's student in the MAIR program at CUHK-Shenzhen, researching efficient AI."
-updated: 2026-12-28
+updated: 2027-01-01
 redirect_from:
   - /about/
   - /about.html
@@ -63,11 +63,11 @@ redirect_from:
 
 <h3 class="pub-subhead">Selected First-Author Publications <a href="https://scholar.google.com/citations?user=UDiUIGwAAAAJ&amp;hl=en">(full list)</a></h3>
 
-<div class="publication-list">
+<div class="publication-list publication-list--featured">
   <div class="pub-item">
     <div class="pub-thumb">
       <a href="/images/publications/ab-attention-overview.png" target="_blank" rel="noopener" aria-label="View the AB-Attention method overview at full size">
-        <img src="/images/publications/ab-attention-teaser.webp?v=2" alt="AB-Attention overview: intra-block clustering selector, probability-weighted sparse sampling, and fine-grained tiled execution." width="960" height="540" decoding="async">
+        <img src="/images/publications/ab-attention-overview.webp" alt="AB-Attention overview: intra-block clustering selector, probability-weighted sparse sampling, and fine-grained tiled execution." width="2400" height="565" decoding="async">
       </a>
     </div>
     <div class="pub-body">
@@ -80,7 +80,7 @@ redirect_from:
   <div class="pub-item">
     <div class="pub-thumb">
       <a href="/images/publications/imts-tokenizer-framework.png" target="_blank" rel="noopener" aria-label="View the IMTS-Tokenizer architecture at full size">
-        <img src="/images/publications/imts-tokenizer-teaser.webp" alt="IMTS-Tokenizer teaser: architecture overview with multi-scale IRAM, anchor-based tokenization, multi-head attention, and query-conditioned prediction head." width="960" height="540" decoding="async">
+        <img src="/images/publications/imts-tokenizer-framework.webp" alt="IMTS-Tokenizer architecture: multi-scale IRAM, anchor-based tokenization, multi-head attention, and query-conditioned prediction head." width="1732" height="680" decoding="async">
       </a>
     </div>
     <div class="pub-body">
